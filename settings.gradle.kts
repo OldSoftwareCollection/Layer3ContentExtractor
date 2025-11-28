@@ -1,4 +1,4 @@
-rootProject.name = "WebContentExtractor"
+rootProject.name = "Layer3ContentExtractor"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {

@@ -1,8 +1,8 @@
-.idea
+.idea/
+!.idea/runConfigurations/
+!.idea/runConfigurations/**
+
 .gradle
 .kotlin
 build
 composeApp/build
-
-# Allowed excepions
-!.idea/runConfigurations
